@@ -18,7 +18,7 @@ for(const f of files.filter(f=>f.endsWith('.html'))){
 }
 const group=await readFile('src/our-group/index.html','utf8');
 for(const id of ['transport','freight','wizard-labs','research','development'])assert(group.includes(`id="${id}"`));
-assert.equal((group.match(/class="portfolio-card"/g)||[]).length,8);
+assert.equal((group.match(/class="portfolio-card"/g)||[]).length,12);
 assert(!group.includes('Fast Freight Solutions'));
 const sitemap=await readFile('src/sitemap.xml','utf8');assert(sitemap.includes('https://www.silverladyholdings.com/our-group/'));
 console.log(`PASS: ${files.length} source files; ${links} internal page/asset links; metadata, JSON-LD, sections and product descriptions.`);
