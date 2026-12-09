@@ -9,3 +9,11 @@
 @media(max-width:849px){.portfolio-hero-grid{grid-template-columns:1fr;gap:0;padding-bottom:40px}.portfolio-seal{display:none}.portfolio-hero .breadcrumb{margin-bottom:40px}.portfolio-hero h1{font-size:76px}.sector-nav{grid-template-columns:repeat(2,1fr)}.portfolio-sector{padding-block:60px}.wizard-intro{grid-template-columns:1fr;gap:20px}.wizard-labs{padding-block:60px}.portfolio-card{padding:25px}.card-top{flex-wrap:wrap;gap:12px}}
 @media(max-width:540px){.portfolio-grid{grid-template-columns:1fr}.portfolio-hero h1{font-size:61px;letter-spacing:-2px}.portfolio-hero .lead{font-size:16px}.sector-nav a{font-size:11px}.sector-heading{gap:16px}.portfolio-card{padding:26px}.wizard-intro h2{font-size:56px}.wizard-intro{margin-bottom:30px}.portfolio-status{font-size:9px}}
 .portfolio-link span{position:relative;display:inline-block;font-size:0;width:10px;height:10px;border-top:1px solid currentColor;border-right:1px solid currentColor}.portfolio-link span:after{content:'';position:absolute;top:3px;right:-1px;width:12px;border-top:1px solid currentColor;transform:rotate(-45deg);transform-origin:center}
+
+.brand-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}
+.brand-destinations .portfolio-card{min-width:0}
+.brand-art{display:flex;align-items:center;min-height:80px;margin-bottom:20px}
+.brand-art img{max-width:100%;object-fit:contain;object-position:left center}
+.destinations-title{font:400 30px/1.2 var(--serif);margin:0 0 18px}
+.sector-route{align-self:center;padding:24px}
+@media(max-width:849px){.brand-destinations{grid-template-columns:1fr}}
