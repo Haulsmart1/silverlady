@@ -30,3 +30,14 @@ for(const name of ['adr-carriers','midnight-express','haulsmart','tms-wizard','d
 }
 assert.match(group,/<h3>Sniffer Shopping AI<\/h3>/);
 assert.match(group,/Coming soon<\/span><\/div><h3>People United<\/h3>/);
+assert.match(group, /id="check-my" aria-labelledby="check-my-title"/);
+for(const [key, label, url] of [
+ ['electric','Electric','https://www.watt.supply/'],
+ ['gas','Gas','https://www.gascheck.app/'],
+ ['water','Water','https://www.watercheck.app/'],
+]){
+ const card=group.split(`data-utility="${key}"`)[1].split('</article>')[0];
+ assert(card.includes(`<h4>Check My ${label}</h4>`), key);
+ assert(card.includes(`href="${url}"`), key);
+ assert(card.includes(`aria-label="Open meter diary — Check My ${label} (opens in a new tab)"`),key);
+}
