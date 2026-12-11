@@ -14,3 +14,17 @@
 .card-logo--wide{width:158px;max-width:100%;height:76px;object-position:left center;border-radius:0}
 .portfolio-card:has(.card-logo) .card-top{margin-bottom:22px;min-height:76px}
 @media(max-width:540px){.card-logo{width:64px;height:64px}.card-logo--wide{width:132px;height:64px}.portfolio-card:has(.card-logo) .card-top{min-height:64px}}
+/* The three meter diaries are one family, with distinct utility colours. */
+.check-my-family{grid-column:1/-1;min-width:0;padding:clamp(14px,2.5vw,28px);background:#dce3ee;border:1px solid #aebacc;border-radius:14px;scroll-margin-top:24px}
+.check-my-intro{display:flex;align-items:center;gap:clamp(14px,3vw,30px);margin-bottom:20px}
+.check-my-brand{display:block;flex:none;width:clamp(135px,22vw,234px);height:auto;border-radius:8px}
+.check-my-intro h3,.check-my-grid h4{font:400 clamp(25px,2.8vw,38px)/1.15 var(--serif);margin:0 0 9px}
+.check-my-intro p{margin:0;color:#394a60;font-size:15px;max-width:42ch}
+.check-my-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.check-my-grid .portfolio-card{padding:clamp(16px,2vw,24px);border-top:4px solid var(--utility)}
+.check-my-grid [data-utility="electric"]{--utility:#dc2740}
+.check-my-grid [data-utility="gas"]{--utility:#e5b015}
+.check-my-grid [data-utility="water"]{--utility:#1474db}
+.check-my-grid .portfolio-link{gap:12px}
+@media(max-width:799px){.check-my-grid{grid-template-columns:1fr}}
+@media(max-width:540px){.check-my-intro{align-items:flex-start;flex-direction:column}.check-my-brand{width:min(190px,100%)}}
