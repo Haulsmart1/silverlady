@@ -18,9 +18,15 @@ for(const f of files.filter(f=>f.endsWith('.html'))){
 }
 const group=await readFile('src/our-group/index.html','utf8');
 for(const id of ['transport','freight','wizard-labs','research','development'])assert(group.includes(`id="${id}"`));
-assert.equal((group.match(/class="portfolio-card"/g)||[]).length,12);
+assert.equal((group.match(/class="portfolio-card"/g)||[]).length,13);
 assert(!group.includes('Fast Freight Solutions'));
 const sitemap=await readFile('src/sitemap.xml','utf8');assert(sitemap.includes('https://www.silverladyholdings.com/our-group/'));
 console.log(`PASS: ${files.length} source files; ${links} internal page/asset links; metadata, JSON-LD, sections and product descriptions.`);
 
 assert(!/in development|being prepared commercially|development-stage/i.test(group));
+assert.equal((group.match(/class="card-logo(?: card-logo--wide)?"/g)||[]).length,11);
+for(const name of ['adr-carriers','midnight-express','haulsmart','tms-wizard','debbie-accounts','social-media-rig','check-my-electric','check-my-gas','check-my-water','sniffer-shopping-ai','people-united']){
+ assert(group.includes(`/assets/card-logos/${name}.webp`),name);
+}
+assert.match(group,/<h3>Sniffer Shopping AI<\/h3>/);
+assert.match(group,/Coming soon<\/span><\/div><h3>People United<\/h3>/);
