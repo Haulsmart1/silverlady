@@ -25,7 +25,7 @@ console.log(`PASS: ${files.length} source files; ${links} internal page/asset li
 
 assert(!/in development|being prepared commercially|development-stage/i.test(group));
 assert.equal((group.match(/class="card-logo(?: card-logo--wide)?"/g)||[]).length,13);
-for(const name of ['adr-carriers','midnight-express','haulsmart','tms-dispatch','debbie-accounts','social-media-rig','check-my-electric','check-my-gas','check-my-water','sniffer-shopping-ai','people-united','crypto-ninja']){
+for(const name of ['adr-carriers','midnight-express','haulsmart','tms-wizard-wordmark','debbie-accounts','social-media-rig','check-my-electric','check-my-gas','check-my-water','sniffer-shopping-ai','people-united','crypto-ninja']){
  assert(group.includes(`/assets/card-logos/${name}.webp`),name);
 }
 assert.match(group,/<h3>Sniffer Shopping AI<\/h3>/);
